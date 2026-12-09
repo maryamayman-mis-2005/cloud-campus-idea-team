@@ -17,3 +17,6 @@ A centralized, cloud-based shared space dedicated to organizing course materials
 1. **Single Source of Truth:** Eliminates confusion from scattered WhatsApp/Telegram links and guarantees everyone studies the latest files.
 2. **24/7 Accessibility:** Students can access their materials from any device (laptop, tablet, or phone) before exams or during labs.
 3. **Time Saving:** Reduces repetitive questions to instructors and classmates asking for missing slides or sheets.
+
+   ## Team Reflection
+Through this mini project, we learned how to collaborate as a team on GitHub without overwriting each other's work. We practiced organizing tasks using Issues, isolating changes in separate branches, and reviewing documentation via Pull Requests before merging to the main branch. The easiest step was creating the repository and writing the initial `README.md` file through the GitHub web interface. The most challenging part at first was understanding how branches and Pull Requests connect to `main` and making sure we reviewed each other's changes before merging. Overall, the workflow made team collaboration much clearer and more structured.
